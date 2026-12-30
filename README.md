@@ -4,7 +4,7 @@
 
 ### Embedded Software Engineer | Automotive Embedded Linux | C/C++ | System-Level Development
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Embedded+Software+Engineer;Automotive+Embedded+Linux;C%2FC%2B%2B+Developer;Linux+System+Programming;Power+Management+%26+System+Software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Embedded+Software+Engineer;Automotive+Embedded+Linux;C%2FC%2B%2B+Developer;Linux+System+Software;Linux+Power+Management" alt="Typing SVG" />
 
 **4+ Years of Experience | Open to International Opportunities 🌍**
 

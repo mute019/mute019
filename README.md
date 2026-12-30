@@ -127,13 +127,11 @@ My goal is to contribute to challenging engineering projects, collaborate with i
 </div>
 
 ---
-## 🐧 Embedded Linux & Operating Systems
+## 🐧 Operating Systems and Architecture
 
 <div align="left">
 
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<img src="https://img.shields.io/badge/Yocto-8BC34A?style=for-the-badge" alt="Yocto"/>
-<img src="https://img.shields.io/badge/Buildroot-333333?style=for-the-badge" alt="Buildroot"/>
 <img src="https://img.shields.io/badge/systemd-333333?style=for-the-badge&logo=systemd&logoColor=white" alt="systemd"/>
 <img src="https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM"/>
 
@@ -143,7 +141,8 @@ My goal is to contribute to challenging engineering projects, collaborate with i
 ## ⚙️ Build Systems & Development Tools
 
 <div align="left">
-
+<img src="https://img.shields.io/badge/Yocto-8BC34A?style=for-the-badge" alt="Yocto"/>
+<img src="https://img.shields.io/badge/Buildroot-333333?style=for-the-badge" alt="Buildroot"/>
 <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
 <img src="https://img.shields.io/badge/Makefile-333333?style=for-the-badge" alt="Makefile"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>

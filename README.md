@@ -193,3 +193,28 @@ My goal is to contribute to challenging engineering projects, collaborate with i
 - BSP & Platform Integration
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=mute019&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mute019&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages"/>
+</p>
+
+---
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=mute019&style=for-the-badge&color=blue" alt="Profile Views"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Building reliable systems, exploring new possibilities, and engineering beyond boundaries.
+
